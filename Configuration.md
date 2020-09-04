@@ -5,7 +5,7 @@ first of all, thank you for choosing my written twitch chatbot to call yours.
 
 Let's go, let's start the wiki.
 
-You will need the following librarie: requests.
+**You will need the following librarie: requests.**
 
 # Configuration
 
