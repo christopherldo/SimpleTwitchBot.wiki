@@ -8,7 +8,7 @@ The Streamer > Moderator > **Owner**
 
 A "**Owner**" can be anyone you want to command your chatbot.
 
-To **add a owner** or see all of them you need to:
+To **add a owner** or see all of them, you need to:
 * Go to **twitchbotDataFiles** folder;
 * open the **owners_list.txt** file
 
