@@ -45,7 +45,7 @@ Let's delete our **"hello"** command: <br>
 `Me: #command delete hello` <br>
 `Bot: The command "hello" was deleted.` <br>
 
-### Special arguments
+## Special arguments
 At the moment, there is just 2 **special arguments**:
 * `(__COUNT__)` _(It add one **count** everytime someone triggers it)_
 * `(__USER__)` _(It **answers who triggered** the command)_
