@@ -50,7 +50,7 @@ At the moment, there is just 2 **special arguments**:
 * `(__COUNT__)` _(It add one **count** everytime someone triggers it)_
 * `(__USER__)` _(It **answers who triggered** the command)_
 
-You can create **special commands** with those ones <br>
+You can create **special commands** and **special autoreplies** with those ones <br>
 
 For example, everytime someone triggers the **#hello command**, the bot **says the user who triggered** and **how many times it was triggered** in general: <br>
 
