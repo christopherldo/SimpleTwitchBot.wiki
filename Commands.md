@@ -3,9 +3,9 @@ Let's go.
 
 # Custom Commands
 After setting up your chatbot, you want to:
-* **create** commands;
-* **edit** commands;
-* **delete** commands.
+* **[create](https://github.com/christopherldo/SimpleTwitchBot/wiki/Commands#creating-commands)** commands;
+* **[edit](https://github.com/christopherldo/SimpleTwitchBot/wiki/Commands#editing-commands)** commands;
+* **[delete](https://github.com/christopherldo/SimpleTwitchBot/wiki/Commands#deleting-commands)** commands.
 
 It is easy.
 
